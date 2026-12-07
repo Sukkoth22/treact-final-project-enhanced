@@ -189,8 +189,33 @@ header .row {
 }
 
 .header__img--wrapper {
-    flex: 0 0 60%;
+    position: relative;
 }
+
+.header__img {
+    width: 100%;
+    display: block;
+}
+
+.header__video {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(100, 21, 255, 0.25);
+    opacity: 0;
+    animation: header-video-in 1s ease 3s forwards;
+    transition: opacity 1s ease;
+}
+
+@keyframes header-video-in {
+    to {
+        opacity: 1;
+    }
+}
+
 /* 
 
 FEATURES ↓

@@ -19,4 +19,14 @@ document.addEventListener("DOMContentLoaded", () => {
             headerVideo.play();
         }, 3000);
     });
+    const valuesVideo = document.querySelector(".values__video");
+    const valuesPlayBtn = document.querySelector(".values__play-btn");
+    valuesPlayBtn.addEventListener("click", () => {
+        valuesVideo.style.animation = "none";
+        valuesVideo.style.opacity = "1";
+        valuesVideo.play();
+    });
+    valuesVideo.addEventListener("ended", () => {
+        valuesVideo.style.opacity = "0";
+    });
 });

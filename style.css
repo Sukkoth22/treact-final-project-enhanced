@@ -468,6 +468,102 @@ PRICING ↓
 
 */
 
+.plans {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 48px;
+}
+
+.plan {
+    width: calc(100% / 3);
+    max-width: 384px;
+    text-align: center;
+    border: 1px solid rgb(226, 232, 240);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.plan__top,
+.plan__middle,
+.plan__bottom {
+    padding: 32px;
+}
+
+.plan__name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.plan__price {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 4px 0;
+}
+
+.plan__duration {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #a0aec0;
+}
+
+.plan__target {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.plan__feature {
+    margin-top: 20px;
+    font-weight: 500;
+    color: #718096;
+}
+
+.plan__button {
+    padding: 16px 32px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(
+        115deg,
+        rgb(56, 178, 172) 0%,
+        rgb(129, 230, 217) 100%
+    );
+    border: none;
+    border-radius: 9999px;
+    cursor: pointer;
+}
+
+.plan:nth-child(1) .plan__top {
+    border-top: 8px solid rgb(56, 178, 172);
+}
+
+.plan:nth-child(2) {
+    background: linear-gradient(
+        135deg,
+        rgb(76, 81, 191) 0%,
+        rgb(102, 126, 234) 100%
+    );
+    color: #fff;
+}
+
+.plan:nth-child(2) .plan__duration,
+.plan:nth-child(2) .plan__feature {
+    color: #e2e8f0;
+}
+
+.plan:nth-child(2) .plan__button {
+    background: #fff;
+    color: #6415ff;
+}
+
+.plan:nth-child(3) .plan__top {
+    border-top: 8px solid rgb(245, 101, 101);
+}
+
 #pricing .row {
     display: flex;
     flex-direction: column;
@@ -482,6 +578,62 @@ TESTIMONIALS ↓
 
 #testimonials .row {
     display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#testimonials .section__para {
+    max-width: 576px;
+    margin: 16px auto 0;
+    text-align: center;
+}
+
+.testimonials {
+    display: flex;
+    margin-top: 48px;
+}
+
+.testimonial {
+    width: 50%;
+    padding: 0 24px;
+}
+
+.testimonial__rating {
+    color: #f6ad55;
+}
+
+.testimonial__quote {
+    margin-top: 16px;
+    font-size: 16px;
+    line-height: 1.625;
+    color: #4a5568;
+}
+
+.testimonial__client {
+    display: flex;
+    align-items: center;
+    margin-top: 24px;
+}
+
+.testimonial__client--img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.testimonial__client--details {
+    margin-left: 16px;
+}
+
+.testimonial__client--name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.testimonial__client--role {
+    font-size: 16px;
+    font-weight: 500;
+    color: #7c8ba1;
 }
 
 /* 

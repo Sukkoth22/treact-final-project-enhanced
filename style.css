@@ -377,7 +377,7 @@ VALUES ↓
 }
 .values__description {
     flex: 0 0 48%;
-    width: 50%
+    width: 50%;
     text-align: left;
 }
 
@@ -457,7 +457,9 @@ VALUES ↓
 }
 
 .value__para {
-    margin:;
+    margin-top: 16px;
+    line-height: 1.625;
+    color: #7c8ba1;
 }
 
 /*

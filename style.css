@@ -867,6 +867,62 @@ MOBILE RESPONSIVENESS ↓
     #pricing .row {
         margin-top: 40px;
     }
+
+    .nav__links {
+        display: none;
+    }
+    .services {
+        flex-direction: column;
+    }
+    .service {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .plans {
+        flex-direction: column;
+        align-items: center;
+    }
+    .plan {
+        width: 100%;
+        margin-bottom: 32px;
+    }
+    .testimonials {
+        flex-direction: column;
+    }
+    .testimonial {
+        width: 100%;
+        margin-bottom: 32px;
+    }
+    .start__row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .start__title,
+    .start__buttons {
+        width: 100%;
+    }
+    .start__buttons {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 32px;
+    }
+    .start__button:nth-child(1) {
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
+    .footer__columns {
+        flex-direction: column;
+    }
+    .footer__column {
+        margin-bottom: 32px;
+    }
+    .footer__bottom {
+        flex-direction: column;
+    }
+    .footer__copyright {
+        margin: 16px 0;
+    }
 }
 
 @media (max-width: 640px) {

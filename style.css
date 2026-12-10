@@ -294,6 +294,34 @@ QUALITY WORK ↓
     width: 100%;
 }
 
+.quality__description {
+    width: 40%;
+}
+
+.quality__features {
+    margin-top: 32px;
+}
+.quality__feature {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.quality__feature--icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #6415ff;
+    color: #fff;
+    font-size: 14px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
 .btn {
     background-color: #6415ff;
     color: #f7fafc;
@@ -441,7 +469,7 @@ VALUES ↓
     left: 53%;
     top: 50%;
     transform: translate(-50%, -50%);
-    width: 85%;
+    width: 100%;
     border-radius: 16px;
     box-shadow: 0 8px 24px rgba(100, 21, 255, 0.25);
     opacity: 0;
@@ -638,6 +666,50 @@ TESTIMONIALS ↓
     font-size: 16px;
     font-weight: 500;
     color: #7c8ba1;
+}
+
+.testimonials__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.testimonials__img--wrapper {
+    width: 50%;
+}
+.testimonials__img {
+    width: 100%;
+    display: block;
+    animation: heartbeat 1.6s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    14% {
+        transform: scale(1.08);
+    }
+    28% {
+        transform: scale(1);
+    }
+    42% {
+        transform: scale(1.08);
+    }
+    70% {
+        transform: scale(1);
+    }
+}
+
+.testimonials__description {
+    width: 50%;
+    padding-left: 48px;
+    text-align: left;
+}
+#testimonials .testimonials__description .section__para {
+    margin: 16px 0 0;
+    text-align: left;
 }
 
 /* 
